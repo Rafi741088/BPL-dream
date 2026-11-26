@@ -1,10 +1,10 @@
 
 import { use } from 'react';
+import AvailablePlayers from '../AvailablePlayers/AvailablePlayers.jsx';
 
 const Players = ({ playersPromise }) => {
   const data = use(playersPromise);
-  console.log(data);
-  return <div>players:</div>;
-}
+  return <AvailablePlayers players={data} />;
+};
 
 export default Players;

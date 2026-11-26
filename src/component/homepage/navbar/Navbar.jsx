@@ -2,11 +2,10 @@ import logo from '../../../assets/logo.png';
 import coin from '../../../assets/coin.png';
 export default function Navbar() {
     return (
-        <div className="navbar bg-base-100 shadow-sm">
+        <div className="navbar bg-base-100 shadow-sm container mx-auto">
             <div className="flex-1">
-                <a className="btn btn-ghost text-xl">
-                    <img src={logo} alt="logo" className='h-11 w-auto
-' />
+                <a className=" text-xl">
+                    <img src={logo} alt="logo" className='h-11 w-auto'/>
                 </a>
             </div>
             <div className="flex-none">
