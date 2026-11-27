@@ -3,9 +3,9 @@ import { FaFlag } from 'react-icons/fa';
 const AvailablePlayers = ({ players }) => {
   return (
     <div className="container mx-auto grid grid-cols-1 gap-4 px-4 py-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:py-10">
-      {players.map((player, index) => (
+      {players.map((player) => (
         <div
-          key={`${player.PlayerName}-${player.playercountry}-${index}`}
+         
           className="card bg-base-100 w-full shadow-sm"
         >
           <figure className=" overflow-hidden">
@@ -39,7 +39,7 @@ const AvailablePlayers = ({ players }) => {
 
             <div className="card-actions mt-2 items-center justify-between">
               <p className="font-bold">${player.price.toLocaleString()}</p>
-              <button className="btn btn-primary btn-sm sm:btn-md">Choose Player</button>
+              <button className="btn btn-ghost btn-sm sm:btn-md">Choose Player</button>
             </div>
           </div>
         </div>
