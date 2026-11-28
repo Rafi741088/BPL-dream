@@ -5,7 +5,7 @@ import bannerImage from '../../../assets/banner-main.png';
 
 function Banner() {
   return (
-    <section className="  relative flex h-[90vh] w-full items-center justify-center bg-cover bg-center bg-no-repeat container mx-auto" style={{ backgroundImage: `url(${bg})`, backgroundColor: '#131313' }}>
+    <section className="  relative flex h-[90vh] w-full items-center justify-center bg-cover rounded-2xl bg-center bg-no-repeat container mx-auto" style={{ backgroundImage: `url(${bg})`, backgroundColor: '#131313' }}>
       <div className="mx-auto w-full max-w-5xl text-center">
         <img
           src={bannerImage}

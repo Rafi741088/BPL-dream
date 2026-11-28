@@ -5,7 +5,7 @@ const AvailablePlayers = ({ players }) => {
     <div className="container mx-auto grid grid-cols-1 gap-4 px-4 py-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:py-10">
       {players.map((player) => (
         <div
-         
+          key={player.PlayerName}
           className="card bg-base-100 w-full shadow-sm"
         >
           <figure className=" overflow-hidden">
