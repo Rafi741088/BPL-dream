@@ -17,8 +17,8 @@ const Players = ({ playersPromise, setcoin, coin }) => {
       return;
     }
 
-    setSelectedPlayers((currentPlayers) => [...currentPlayers, player]);
-    setcoin((currentCoin) => currentCoin - player.price);
+    setSelectedPlayers([...selectedPlayers, player]);
+    setcoin(coin - player.price);
     alert(`${player.PlayerName} has been selected!`);
   };
 
