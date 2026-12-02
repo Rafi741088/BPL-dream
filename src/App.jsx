@@ -23,7 +23,7 @@ function App() {
       <Navbar coin={coin} />
       <Banner />
       <Suspense fallback={<div>Loading players...</div>}>
-        <Players playersPromise={playersPromise} setcoin={setcoin} />
+        <Players playersPromise={playersPromise} setcoin={setcoin} coin={coin} />
       </Suspense>
     </>
   );

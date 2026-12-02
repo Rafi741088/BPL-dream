@@ -2,18 +2,24 @@
 import { use, useState } from 'react';
 import AvailablePlayers from '../AvailablePlayers/AvailablePlayers.jsx';
 
-const Players = ({ playersPromise, setcoin }) => {
+const Players = ({ playersPromise, setcoin, coin }) => {
   const players = use(playersPromise);
-  const [selectedType, setSelectedType] = useState('available');
   const [selectedPlayers, setSelectedPlayers] = useState([]);
+  const [selectedType, setSelectedType] = useState('available');
 
   const handleChoosePlayer = (player) => {
     if (selectedPlayers.some((selectedPlayer) => selectedPlayer.PlayerName === player.PlayerName)) {
       return;
     }
 
-    setSelectedPlayers([...selectedPlayers, player]);
-    setcoin((Coin) => Coin - player.price);
+    if (coin < player.price) {
+      alert('Not enough coins to select this player!');
+      return;
+    }
+
+    setSelectedPlayers((currentPlayers) => [...currentPlayers, player]);
+    setcoin((currentCoin) => currentCoin - player.price);
+    alert(`${player.PlayerName} has been selected!`);
   };
 
   return <div className="container mx-auto my-15">
