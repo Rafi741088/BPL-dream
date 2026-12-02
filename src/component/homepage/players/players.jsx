@@ -2,21 +2,40 @@
 import { use, useState } from 'react';
 import AvailablePlayers from '../AvailablePlayers/AvailablePlayers.jsx';
 
-const Players = ({ playersPromise }) => {
-  const data = use(playersPromise);
-  const[selectedType,setselectedType]=useState("available");
-  console.log(selectedType,"selectedType");
+const Players = ({ playersPromise, setcoin }) => {
+  const players = use(playersPromise);
+  const [selectedType, setSelectedType] = useState('available');
+  const [selectedPlayers, setSelectedPlayers] = useState([]);
+
+  const handleChoosePlayer = (player) => {
+    if (selectedPlayers.some((selectedPlayer) => selectedPlayer.PlayerName === player.PlayerName)) {
+      return;
+    }
+
+    setSelectedPlayers([...selectedPlayers, player]);
+    setcoin((Coin) => Coin - player.price);
+  };
 
   return <div className="container mx-auto my-15">
 
     <div className='flex justify-between gap-4 items-center mb-5'>
-      <h2 className="font-bold text-xl">Available Players</h2>
+     { selectedType === 'available' ? <h2 className="font-bold text-xl">Available Players</h2>:<h2 className="font-bold text-xl">Selected ({selectedPlayers.length}/6) Players</h2> }
       <div>
-        <button class="btn bg-[#EEFF00] rounded-r-none rounded-l-xl text-black">Available</button>
-        <button class="btn bg-auto rounded-l-none rounded-r-xl ">Selected (0)</button>
+        <button
+        onClick={() => setSelectedType('available')}
+        className={`btn ${selectedType === 'available' ? 'bg-[#EEFF00]' : ''} rounded-r-none rounded-l-xl text-black`}>Available</button>
+
+
+        <button
+        onClick={() => setSelectedType('selected')}
+        className={`btn ${selectedType === 'selected' ? 'bg-[#EEFF00]' : ''} bg-auto rounded-l-none rounded-r-xl`}>Selected ({selectedPlayers.length})</button>
       </div>
     </div>
-    <AvailablePlayers players={data} />
+    <AvailablePlayers
+      players={selectedType === 'available' ? players : selectedPlayers}
+      selectedPlayers={selectedPlayers}
+      onChoosePlayer={handleChoosePlayer}
+    />
   </div>;
 };
 

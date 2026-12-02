@@ -8,7 +8,7 @@
     "battingstyle": "Right Hand Bat",
     "bowlingstyle": "Right Arm Medium",
     "img": "https://i.ibb.co.com/PsJdcq2F/licensed-image.jpg",
-    "price": 15000000
+    "price": 15000
   },
   {
     "PlayerName": "Rohit Sharma",
@@ -18,7 +18,7 @@
     "battingstyle": "Right Hand Bat",
     "bowlingstyle": "Right Arm Off Break",
     "img": "https://i.ibb.co.com/hx5kfpb0/licensed-image-1.jpg",
-    "price": 14000000
+    "price": 14000
   },
   {
     "PlayerName": "Babar Azam",
@@ -28,7 +28,7 @@
     "battingstyle": "Right Hand Bat",
     "bowlingstyle": "Right Arm Off Break",
     "img": "https://i.ibb.co.com/ymfMwry2/Babar-Azam.jpg",
-    "price": 13000000
+    "price": 13000
   },
   {
     "PlayerName": "Jos Buttler",
@@ -38,7 +38,7 @@
     "battingstyle": "Right Hand Bat",
     "bowlingstyle": "Right Arm Medium",
     "img": "https://i.ibb.co.com/qYCL1xD5/images.webp",
-    "price": 12500000
+    "price": 12500
   },
   {
     "PlayerName": "Ben Stokes",
@@ -48,7 +48,7 @@
     "battingstyle": "Left Hand Bat",
     "bowlingstyle": "Right Arm Fast Medium",
     "img": "https://i.ibb.co.com/p6DxYZQs/422652.webp",
-    "price": 12000000
+    "price": 12000
   },
   
   {
@@ -59,6 +59,6 @@
     "battingstyle": "Left Hand Bat",
     "bowlingstyle": "Slow Left Arm Orthodox",
     "img": "https://i.ibb.co.com/KzGkMvzd/11-500x500.png",
-    "price": 10000000
+    "price": 100000
   }
 ]

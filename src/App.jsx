@@ -1,6 +1,6 @@
-import { Suspense } from 'react';
+import { Suspense, useState } from 'react';
 import Navbar from './component/homepage/navbar/Navbar.jsx';
-import Banner from './component/homepage/banner/Banner.jsx';
+import Banner from './component/homepage/Banner/Banner.jsx';
 import Players from './component/homepage/players/players.jsx';
 
 import './App.css';
@@ -14,13 +14,16 @@ const fetchPlayers = async () => {
 };
 const playersPromise = fetchPlayers();
 
+
 function App() {
+  const [coin, setcoin] = useState(50000);
+  
   return (
     <>
-      <Navbar />
+      <Navbar coin={coin} />
       <Banner />
       <Suspense fallback={<div>Loading players...</div>}>
-        <Players playersPromise={playersPromise} />
+        <Players playersPromise={playersPromise} setcoin={setcoin} />
       </Suspense>
     </>
   );
